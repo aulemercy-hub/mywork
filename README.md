@@ -1,12 +1,29 @@
 # 🚀 My Personal Portfolio 
 
-This is a modern, performance-optimized portfolio website built to showcase my full-stack development skills with a strong focus on SaaS and FinTech landing pages development.
+A portfolio website built to showcase my full-stack development skills with a strong focus on SaaS and FinTech landing pages development.
 
 🔗 Built with Django + Bootstrap  
 ⚡ Optimized for performance & conversion  
 📩 Includes lead collection functionality  
 
 ---
+
+## 📸 Project Screenshots
+
+### Homepage
+<img src="screenshots/homepage.jpg" width="700">
+
+### Portfolio
+<img src="screenshots/portfolio.PNG" width="700">
+
+### Why work with me
+<img src="screenshots/why me.PNG" width="700">
+
+### Services
+<img src="screenshots/services.PNG" width="700">
+
+### Testimonials
+<img src="screenshots/testimonials.PNG" width="700">
 
 ## 👨‍💻 About The Project
 
