@@ -1,10 +1,20 @@
 # 🚀 My Personal Portfolio 
 
-A portfolio website built to showcase my full-stack development skills with a strong focus on SaaS and FinTech landing pages development.
+This is my personal developer portfolio built to showcase my work as a Full-Stack Developer focused on SaaS and FinTech products.
 
-🔗 Built with Django + Bootstrap  
-⚡ Optimized for performance & conversion  
-📩 Includes lead collection functionality  
+The goal of this project is to demonstrate how I design high-converting landing pages and structured backend systems that combine modern frontend interfaces with Django-powered functionality.
+
+Rather than building static pages, I focus on creating real product-ready systems — integrating lead collection, scalable architecture, and clean UI structure to support business goals.
+
+The portfolio highlights projects that emphasize:
+
+Conversion-focused landing page design
+
+Structured Django backend systems
+
+Clean and scalable code architecture
+
+Responsive, mobile-first interfaces  
 
 ---
 
